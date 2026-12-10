@@ -8,7 +8,8 @@ This repository contains the official PyTorch implementation of paper **"Towards
 </div>
 
 ## News
-- [2025.03] We released SoccerReplay-1988 for non-commercial use. See the [dataset page](https://huggingface.co/datasets/SJTU-AI4Sports/SoccerReplay-1988) for the current access process.
+- [2026.12] SoccerReplay-1988 moved from the personal Hugging Face account `Homie0609` to the `SJTU-AI4Sports` organization. [Request dataset access on Hugging Face](https://huggingface.co/datasets/SJTU-AI4Sports/SoccerReplay-1988).
+- [2025.03] We released SoccerReplay-1988 for non-commercial use.
 - [2025.02] 🎉Our paper has been accepted to CVPR 2025.
 - [2025.01] We have open-sourced our codes and checkpoints for UniSoccer.
 - [2024.12] Our pre-print paper is released on arXiv.
